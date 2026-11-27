@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏨 StayEase — Hotel Booking Platform
+# 🏨 StayEase-basic(main version is building in private)
 
 ### *A production-grade, full-stack hotel booking ecosystem with live worldwide inventory, AI-powered search, multi-source enrichment, and role-based analytics dashboards.*
 
