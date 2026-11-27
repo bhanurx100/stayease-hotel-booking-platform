@@ -13,7 +13,6 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue?logo=docker)](https://www.docker.com)
 [![Playwright](https://img.shields.io/badge/E2E-Playwright-orange?logo=playwright)](https://playwright.dev)
 
-**[🌐 Live Demo](https://stayease-hotel-booking-platform.vercel.app)** · **[📖 API Docs](https://stayease-hotel-booking-platform-1-49bo.onrender.com/api-docs)** · **[📊 API Status](https://stayease-hotel-booking-platform.vercel.app/api-status)**
 
 </div>
 
